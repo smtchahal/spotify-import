@@ -16,19 +16,18 @@ vi .env # edit in your OAuth credentials here
 ```
 $ ./spotify_import.py -h
 
-usage: spotify_import.py [-h] username songs destination ...
+usage: spotify_import.py [-h] songs destination ...
 
 Simple CLI utility to import songs into a Spotify library or playlist
 
 positional arguments:
-  username     your Spotify username
   songs        path to your songs.txt or songs.csv file
   destination  where to save the songs, one of: library, playlist
     library    in your Spotify library, or your "Liked Songs", or whatever
                Spotify is calling it these days
     playlist   in a newly created playlist of the specified name
 
-optional arguments:
+options:
   -h, --help   show this help message and exit
 
 ```
